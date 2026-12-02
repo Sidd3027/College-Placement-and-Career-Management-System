@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile | Company | College Placement Portal</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="inner">
+        <a class="brand" href="../index.html">College Placement Portal</a>
+        <nav><a href="../index.html">Home</a><a href="../login.html">Logout</a></nav>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="role">Company Panel</div>
+        <a href="dashboard.html">Dashboard</a
+        ><a href="profile.html" class="active">Company Profile</a
+        ><a href="post-job.html">Post Job</a
+        ><a href="manage-jobs.html">Manage Jobs</a
+        ><a href="applicants.html">Applicants</a
+        ><a href="interviews.html">Interviews</a>
+        <a class="logout" href="../login.html">Logout</a>
+      </aside>
+      <main class="content">
+        <div class="page-head">
+          <h1>Company profile</h1>
+        </div>
+        <form action="#" method="post">
+          <div class="card">
+            <div class="form-grid">
+              <div class="row">
+                <label for="cname">Company name</label>
+                <input type="text" id="cname" name="cname" value="TechNova Solutions" required>
+              </div>
+              <div class="row">
+                <label for="industry">Industry</label>
+                <select id="industry" name="industry">
+                  <option value="Information Technology">Information Technology</option>
+                  <option value="Manufacturing">Manufacturing</option>
+                  <option value="Construction">Construction</option>
+                  <option value="Finance">Finance</option>
+                  <option value="Consulting">Consulting</option>
+                  <option value="IT">IT</option>
+                  <option value="Analytics">Analytics</option>
+                  <option value="Infrastructure">Infrastructure</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="row">
+                <label for="hr">HR contact person</label>
+                <input type="text" id="hr" name="hr">
+              </div>
+              <div class="row">
+                <label for="hremail">HR email</label>
+                <input type="email" id="hremail" name="hremail" required>
+              </div>
+              <div class="row">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+              <div class="row">
+                <label for="web">Website</label>
+                <input type="text" id="web" name="web" value="www.technova.example">
+              </div>
+              <div class="row">
+                <label for="location">Location</label>
+                <input type="text" id="location" name="location">
+              </div>
+            </div>
+            <div class="row">
+              <label for="about">About the company</label>
+              <textarea id="about" name="about">TechNova Solutions builds web and mobile software for retail and logistics customers.</textarea>
+            </div>
+            <button class="btn" type="submit">Save profile</button>
+          </div>
+        </form>
+      </main>
+    </div>
+    <script src="../js/app.js"></script>
+    <script src="../js/company.js"></script>
+  </body>
+</html>
