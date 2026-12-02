@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interviews | Company | College Placement Portal</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="inner">
+        <a class="brand" href="../index.html">College Placement Portal</a>
+        <nav><a href="../index.html">Home</a><a href="../login.html">Logout</a></nav>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="role">Company Panel</div>
+        <a href="dashboard.html">Dashboard</a
+        ><a href="profile.html">Company Profile</a
+        ><a href="post-job.html">Post Job</a
+        ><a href="manage-jobs.html">Manage Jobs</a
+        ><a href="applicants.html">Applicants</a
+        ><a href="interviews.html" class="active">Interviews</a>
+        <a class="logout" href="../login.html">Logout</a>
+      </aside>
+      <main class="content">
+        <div class="page-head">
+          <h1>Interviews</h1>
+        </div>
+        <div class="card">
+          <h2>Schedule an interview</h2>
+          <form id="scheduleForm" action="#" method="post">
+            <div class="form-grid">
+              <div class="row">
+                <label for="job">Job</label>
+                <select id="job" name="job" required>
+                  <option value="">Select a job</option>
+                </select>
+              </div>
+              <div class="row">
+                <label for="interviewStudent">Applicant</label>
+                <select id="interviewStudent" name="student" required disabled>
+                  <option value="">Select a job first</option>
+                </select>
+              </div>
+              <div class="row">
+                <label for="round">Round</label>
+                <select id="round" name="round" required>
+                  <option value="Aptitude test">Aptitude test</option>
+                  <option value="Technical interview">Technical interview</option>
+                  <option value="HR interview">HR interview</option>
+                </select>
+              </div>
+              <div class="row">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+              </div>
+              <div class="row">
+                <label for="time">Time</label>
+                <input type="time" id="time" name="time" required>
+              </div>
+              <div class="row">
+                <label for="mode">Mode</label>
+                <select id="mode" name="mode" required>
+                  <option value="Campus">Campus</option>
+                  <option value="Online">Online</option>
+                </select>
+              </div>
+              <div class="row">
+                <label for="venue">Venue or meeting link</label>
+                <input type="text" id="venue" name="venue" required>
+              </div>
+            </div>
+            <button class="btn" type="submit">Schedule</button>
+          </form>
+        </div>
+        <h2 class="section-gap">Scheduled interviews</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Job</th>
+                <th>Round</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Candidates</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Software Engineer</td>
+                <td>Technical interview</td>
+                <td>25 Oct 2026</td>
+                <td>10:00 am</td>
+                <td>6</td>
+                <td><span class="badge blue">Scheduled</span></td>
+              </tr>
+              <tr>
+                <td>Software Engineer</td>
+                <td>HR interview</td>
+                <td>26 Oct 2026</td>
+                <td>2:00 pm</td>
+                <td>4</td>
+                <td><span class="badge blue">Scheduled</span></td>
+              </tr>
+              <tr>
+                <td>QA Engineer</td>
+                <td>Aptitude test</td>
+                <td>28 Oct 2026</td>
+                <td>11:00 am</td>
+                <td>15</td>
+                <td><span class="badge yellow">Pending</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+    <script src="../js/app.js"></script>
+    <script src="../js/company.js"></script>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Job | Company | College Placement Portal</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="inner">
+        <a class="brand" href="../index.html">College Placement Portal</a>
+        <nav><a href="../index.html">Home</a><a href="../login.html">Logout</a></nav>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="role">Company Panel</div>
+        <a href="dashboard.html">Dashboard</a
+        ><a href="profile.html">Company Profile</a
+        ><a href="post-job.html" class="active">Post Job</a
+        ><a href="manage-jobs.html">Manage Jobs</a
+        ><a href="applicants.html">Applicants</a
+        ><a href="interviews.html">Interviews</a>
+        <a class="logout" href="../login.html">Logout</a>
+      </aside>
+      <main class="content">
+        <div class="page-head">
+          <h1>Post a job</h1>
+        </div>
+        <form action="#" method="post">
+          <div class="card">
+            <div class="form-grid">
+              <div class="row">
+                <label for="title">Job title</label>
+                <input type="text" id="title" name="title" placeholder="e.g. Software Engineer" required>
+              </div>
+              <div class="row">
+                <label for="loc">Location</label>
+                <input type="text" id="loc" name="loc" placeholder="e.g. Pune" required>
+              </div>
+              <div class="row">
+                <label for="type">Job type</label>
+                <select id="type" name="type">
+                  <option>Full time</option>
+                  <option>Internship</option>
+                  <option>Internship with job offer</option>
+                </select>
+              </div>
+              <div class="row">
+                <label for="pkg">Package (LPA)</label>
+                <input type="number" id="pkg" name="pkg" placeholder="e.g. 6" required>
+              </div>
+              <div class="row">
+                <label for="cgpa">Minimum CGPA</label>
+                <input type="number" id="cgpa" name="cgpa" placeholder="e.g. 7.0" required>
+              </div>
+              <div class="row">
+                <label for="last">Last date to apply</label>
+                <input type="date" id="last" name="last" required>
+              </div>
+            </div>
+            <div class="row">
+              <label>Eligible branches</label>
+              <div class="checks">
+                <label><input type="checkbox" name="branch" value="Computer Science"> Computer Science</label
+                ><label><input type="checkbox" name="branch" value="Information Technology"> Information Technology</label
+                ><label><input type="checkbox" name="branch" value="Electronics"> Electronics</label
+                ><label><input type="checkbox" name="branch" value="Mechanical"> Mechanical</label
+                ><label><input type="checkbox" name="branch" value="Civil"> Civil</label
+                ><label><input type="checkbox" name="branch" value="Electrical"> Electrical</label>
+              </div>
+            </div>
+            <div class="row">
+              <label for="skills">Required skills</label>
+              <input type="text" id="skills" name="skills" placeholder="e.g. HTML, CSS, JavaScript">
+            </div>
+            <div class="row">
+              <label for="desc">Job description</label>
+              <textarea id="desc" name="desc" required></textarea>
+            </div>
+            <button class="btn" type="submit">Post job</button>
+          </div>
+        </form>
+      </main>
+    </div>
+    <script src="../js/app.js"></script>
+    <script src="../js/company.js"></script>
+  </body>
+</html>

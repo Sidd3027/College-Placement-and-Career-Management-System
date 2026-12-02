@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs | Administrator | College Placement Portal</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="inner">
+        <a class="brand" href="../index.html">College Placement Portal</a>
+        <nav><a href="../index.html">Home</a><a href="../login.html">Logout</a></nav>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="role">Administrator Panel</div>
+        <a href="dashboard.html">Dashboard</a
+        ><a href="students.html">Students</a
+        ><a href="companies.html">Companies</a
+        ><a href="jobs.html" class="active">Jobs</a
+        ><a href="applications.html">Applications</a
+        ><a href="placements.html">Placements</a
+        ><a href="reports.html">Reports</a>
+        <a class="logout" href="../login.html">Logout</a>
+      </aside>
+      <main class="content">
+        <div class="page-head">
+          <h1>Job postings</h1>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Job title</th>
+                <th>Company</th>
+                <th>Package</th>
+                <th>Last date</th>
+                <th>Applicants</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Software Engineer</td>
+                <td>TechNova Solutions</td>
+                <td>6 LPA</td>
+                <td>30 Oct 2026</td>
+                <td>32</td>
+                <td><span class="badge green">Open</span></td>
+                <td><a class="btn small light" href="#">View</a></td>
+              </tr>
+              <tr>
+                <td>Data Analyst</td>
+                <td>Insightly Analytics</td>
+                <td>5 LPA</td>
+                <td>02 Nov 2026</td>
+                <td>28</td>
+                <td><span class="badge green">Open</span></td>
+                <td><a class="btn small light" href="#">View</a></td>
+              </tr>
+              <tr>
+                <td>Site Engineer</td>
+                <td>BuildRight Infra</td>
+                <td>4 LPA</td>
+                <td>08 Nov 2026</td>
+                <td>0</td>
+                <td><span class="badge yellow">Pending</span></td>
+                <td><a class="btn small" href="#">Approve</a>
+                <a class="btn small red" href="#">Reject</a></td>
+              </tr>
+              <tr>
+                <td>Backend Developer</td>
+                <td>TechNova Solutions</td>
+                <td>7 LPA</td>
+                <td>15 Oct 2026</td>
+                <td>10</td>
+                <td><span class="badge red">Closed</span></td>
+                <td><a class="btn small light" href="#">View</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+    <script src="../js/app.js"></script>
+    <script src="../js/admin.js"></script>
+  </body>
+</html>
